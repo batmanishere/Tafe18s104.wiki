@@ -2,6 +2,8 @@ Welcome to the Tafe18s104 wiki!
 
 This wiki describes the **Start_Finance Application** as developed by team Tafe18s104 in march-april 2014.
 
+***
+
 # Contents: 
  
 * Application Definition
