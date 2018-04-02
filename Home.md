@@ -8,4 +8,4 @@ This wiki describes the **Start_Finance Application** as developed by team Tafe1
  
 * [Application Definition](https://github.com/batmanishere/Tafe18s104/wiki/Application-Definition)
 * [Member Structures](https://github.com/batmanishere/Tafe18s104/wiki/Member-Structures)
-* Glossary of Terms
+* [Glossary of Terms](https://github.com/batmanishere/Tafe18s104/wiki/Glossary-of-Terms)
