@@ -7,5 +7,5 @@ This wiki describes the **Start_Finance Application** as developed by team Tafe1
 # Contents: 
  
 * [Application Definition](https://github.com/batmanishere/Tafe18s104/wiki/Application-Definition)
-* Member Structures
+* [Member Structures](https://github.com/batmanishere/Tafe18s104/wiki/Member-Structures)
 * Glossary of Terms
