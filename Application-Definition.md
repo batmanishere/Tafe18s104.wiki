@@ -10,3 +10,5 @@ The software enables users to perform these functions for:
 * Their appointment information
 * Their online shopping list.
 
+[Go Home](https://github.com/batmanishere/Tafe18s104/wiki)
+
