@@ -1,14 +1,14 @@
-Tafe18s104: Start_Finance Application Definition:
+# Tafe18s104: Start_Finance Application Definition:
 
-The Start_Finace Application is a  product of ITWorks (fictional company).
+The **Start_Finace Application** is a  product of ITWorks (fictional company).
 The product is developed using Microsoft visual studio 2015 UWP - C#- Using the SQLite database.
 
 The app is designed to implement various functional areas of Finance maintenance.
 
 Features undergoing development include:The ability to add, update, and delete records relating to a given user.
 The software enables users to perform these functions for:
--Their personal information
--Their contact details
--Their appointment information
--Their online shopping list.
+* Their personal information
+* Their contact details
+* Their appointment information
+* Their online shopping list.
 
