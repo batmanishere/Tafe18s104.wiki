@@ -1,16 +1,16 @@
 
 
 ## Team Leader
-Isaac Vanderwal
+Dhammika
 
 ## Members
 Alex Rogers
 
-Dhammika
-
 Markus Ooi Zong Xian
 
+##Dropped out
 
+Isaac Vanderwal
 ***
 
 [Go Home](https://github.com/batmanishere/Tafe18s104/wiki)
